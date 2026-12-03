@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>AI News Reader</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="shell">
+
+        <h1>AI News Reader</h1>
+        <p class="tagline">Latest news with AI summary, translation & audio.</p>
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <div class="control-group">
+                <label>Language</label>
+                <select id="languageSelect">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="kn">Kannada</option>
+                    <option value="ta">Tamil</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button id="summarizeBtn">⚡ Get Latest News</button>
+                <button id="nextBtn" class="secondary">Next ➜</button>
+            </div>
+        </div>
+
+        <div id="status"></div>
+
+        <!-- MAIN CONTENT AREA -->
+        <div class="row">
+
+            <!-- LEFT: ARTICLE -->
+            <div class="card half">
+                <h2>Article</h2>
+                <h3 id="articleTitle">(No article loaded)</h3>
+                <p id="articleMeta" class="meta"></p>
+            </div>
+
+            <!-- RIGHT: SUMMARY -->
+            <div class="card half">
+                <h2>Summary</h2>
+                <div id="summaryBox"></div>
+            </div>
+
+        </div>
+
+        <!-- AUDIO SECTION -->
+        <div class="card full">
+            <h2>Audio</h2>
+            <audio id="audioPlayer" controls></audio>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
